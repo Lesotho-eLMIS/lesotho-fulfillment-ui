@@ -1,3 +1,22 @@
+6.1.7-SNAPSHOT / WIP
+==================
+Improvements:
+* [OE-96](https://openlmis.atlassian.net/browse/OE-96): Removed unnecessary files from the moved quantity-unit-toggle component
+
+6.1.6 / 2025-03-31
+==================
+
+6.1.5 / 2024-10-31
+==================
+Bug fixes:
+* [OLMIS-7375](https://openlmis.atlassian.net/browse/OLMIS-7375): Fixed search input overlaping with the table when no supplying facility was selected.
+* [OLMIS-6917](https://openlmis.atlassian.net/browse/OLMIS-6917): Disabled autoselect for supplying facility.
+Improvements:
+* [OIS-24](https://openlmis.atlassian.net/browse/OIS-24): Adjusted all components styles to support RTL
+
+6.1.4 / 2023-11-07
+==================
+
 6.1.3 / 2023-06-26
 ==================
 Bug fixes:
