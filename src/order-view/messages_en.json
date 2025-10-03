@@ -7,8 +7,6 @@
     "orderView.endDate": "End date",
     "orderView.facility": "Facility",
     "orderView.lastUpdated": "Last updated",
-    "orderView.noOrdersFound": "No orders found",
-    "orderView.orderNumber": "Order no.",
     "orderView.period": "Period",
     "orderView.print": "Print",
     "orderView.retry": "Retry transfer",
@@ -20,7 +18,9 @@
     "orderView.startDate": "Start date",
     "orderView.status": "Status",
     "orderView.supplyingFacility": "Supplying facility",
-    "orderView.viewOrders": "View Orders",
     "orderView.periodStart": "Processing period start",
-    "orderView.periodEnd": "Processing period end"
+    "orderView.periodEnd": "Processing period end",
+    "orderView.viewOrders": "View Supply Requests",
+    "orderView.noOrdersFound": "No supply requests found",
+    "orderView.orderNumber": "Supply requests no."
 }
